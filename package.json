@@ -1,6 +1,6 @@
 {
   "name": "@stackline/karma-firefox-launcher",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "A Karma plugin. Launcher for Firefox.",
   "main": "index.js",
   "scripts": {
@@ -75,5 +75,9 @@
   "publishConfig": {
     "access": "public",
     "registry": "https://registry.npmjs.org"
+  },
+  "overrides": {
+    "glob@>=9 <14.0.3": "14.0.3",
+    "minimatch@>=7 <11.0.4": "11.0.4"
   }
 }

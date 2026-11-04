@@ -10,7 +10,7 @@
 
 **[Documentation](https://alexandro.net/docs/vanilla/karma-firefox-launcher/)** | **[npm](https://www.npmjs.com/package/@stackline/karma-firefox-launcher)** | **[Issues](https://github.com/alexandroit/stackline-karma-firefox-launcher/issues)** | **[Repository](https://github.com/alexandroit/stackline-karma-firefox-launcher)**
 
-**Current package version:** `1.0.2`
+**Current package version:** `1.0.3`
 
 ---
 
@@ -22,7 +22,7 @@
 
 | Item | Value |
 | :--- | :--- |
-| Package | `@stackline/karma-firefox-launcher@1.0.2` |
+| Package | `@stackline/karma-firefox-launcher@1.0.3` |
 | API target | `karma-firefox-launcher@2.1.3` |
 | Supported Node.js | `See supported framework requirements` |
 | License | `MIT` |
